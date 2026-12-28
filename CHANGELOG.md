@@ -1,5 +1,36 @@
 # Changelog
 
+## 2026-12-28 — New structure
+
+The exercises follow the lessons of the AI Engineering syllabus: 8 exercises stay, some of them adapted, and 12 are added. The numbers changed. The LearnPack uses Python 3.15, `pytest` 9.2.0 and `pytest-testdox` 3.1.0.
+
+In exercises with several files, `<name>.solution.hide.py` is the solution of `<name>.py`.
+
+| Exercise | Origin |
+| -------- | ------ |
+| `001-hello-name` | `005-hello-name` |
+| `002-previous-and-next` | `006-previous-and-next` |
+| `003-apple-sharing` | `007-apple-sharing` |
+| `004-car-route` | `018-car-route` |
+| `005-total-cost` | `017-total-cost` |
+| `006-is-leap-year` | `024-is-leap-year` |
+| `007-factorial` | `025-factorial` |
+| `008-count-digits` | `026-count-digits` |
+| `009-the-lost-total` | new |
+| `010-the-wrong-price` | new |
+| `011-the-visit-counter` | new |
+| `012-the-total-that-keeps-growing` | new |
+| `013-three-receipt-lines` | new |
+| `014-shipping-costs` | new |
+| `015-movie-tickets` | new |
+| `016-clean-checkout` | new |
+| `017-move-it-to-a-module` | new |
+| `018-two-areas` | new |
+| `019-the-noisy-module` | new |
+| `020-break-the-circle` | new |
+
+Removed exercises, still available in the Git history: `001-hello-world`, `002-sum-of-three-numbers`, `003-square-of-a-number`, `004-area-of-right-triangle`, `008-hours-and-minutes`, `009-two-timestamps`, `010-digital-clock`, `011-two-digits`, `012-swap-digits`, `013-last-two-digits`, `014-tens-digit`, `015-sum-of-digits`, `016-first-decimal-digit`, `019-century`, `020-day-of-week`, `021-square-root`, `022-economic-order-formula`, `023-sum-of-repeated-digits`.
+
 ## 2026-11-16 — Initial split from master-python-programming-exercises
 
 This LearnPack was created from [master-python-programming-exercises](https://github.com/4GeeksAcademy/master-python-programming-exercises).

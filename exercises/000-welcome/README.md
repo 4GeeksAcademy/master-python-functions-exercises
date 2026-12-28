@@ -1,24 +1,27 @@
-# `000` Welcome to Master Python: Functions and Numbers
+# `000` Welcome to Master Python: Functions and Refactoring
 
 We are very excited to have you here! 🎉
 
-In this LearnPack you will solve small numeric problems by writing functions. Almost every exercise asks you to **return** a value (not print it), so the tests can check your result.
+In this LearnPack you will write functions, fix functions that don't work, and organize code that works but is hard to maintain.
 
 ## What will you practice?
 
-- **Exercises:** `001-026`
-- **Focus:** defining functions, parameters, `return` (including several values), arithmetic operators, integer division and modulo, the `math` module, rounding, conditionals and simple loops
-- **Difficulty:** beginner
+| Exercises | What you practice |
+| --------- | ----------------- |
+| `001-008` | Write a function from its signature and examples |
+| `009-012` | Find and fix scope errors: local and global variables, pure functions |
+| `013-016` | Refactor duplicated code into functions, with default values and named arguments |
+| `017-020` | Move functions to modules and import them |
 
 ## How to work on each exercise
 
 1. Read the instructions.
-2. Write your solution in `app.py`.
-3. Click **Run** to see what your code prints.
+2. Click **Run** to see what the starter code does. In many exercises there is already a program, and some of them start with an error on purpose.
+3. Write your solution in `app.py`. In exercises `017-020` you will also work with other files in the same folder.
 4. Click **Test** and iterate until every test passes.
 
-## Where does this fit?
+> **Refactoring exercises (`013-016`):** the starter program already prints the right result. The tests also check that the repeated code is gone.
 
-This is step **4 of 6** in the Python practice path. If you haven't done [Python Lists and Loops](https://github.com/4GeeksAcademy/python-lists-loops-programming-exercises) yet, we recommend starting there. When you finish, continue with [Master Python: Strings and Collections](https://github.com/4GeeksAcademy/master-python-collections-exercises).
+Write the code yourself. You can use AI to ask questions and to move forward when you get stuck, but don't ask it to write the code for you. You only need what you have already learned: variables, conditionals, loops, functions and modules.
 
 Click **Next →** in the top right corner when you are ready.
